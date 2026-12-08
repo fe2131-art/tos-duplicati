@@ -1,0 +1,63 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: duplicati/duplicati:2.4.1.2-stable
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # All server state lives under /data (XDG_CONFIG_HOME=/data
+      # in the image env): the server database
+      # Duplicati/Duplicati-server.sqlite, machineid.txt and
+      # installation.txt were all written there on a test boot, and
+      # a restart re-read the same database, so only this path is
+      # mounted. An empty data folder is safe: the server creates
+      # its database on first start. Back this folder up with the
+      # rest of the NAS data. Backup destinations themselves are
+      # NOT under /data: the user picks them in the web UI (local
+      # folder, USB drive, cloud storage), and the package promises
+      # no destination.
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Web UI only (the server listens on 8200 by default,
+    # DUPLICATI__WEBSERVICE_PORT=8200 in the image env).
+    # No other port is published (the single-port policy, same
+    # as the other apps).
+    ports:
+      - "18117:8200"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image declares no User, and its
+    # entrypoint (/usr/bin/tini -- /run-as-user.sh) only drops
+    # privileges when UID/GID env vars are set; with none set
+    # it execs duplicati-server as root by design. The package
+    # sets no UID/GID, so it leaves the image's own user alone
+    # (same reasoning as Chroma #37). Root execution means the
+    # TOS data folder is writable by construction.
+    # No command: override — the image's own Entrypoint + Cmd
+    # (tini -- /run-as-user.sh duplicati-server) boots the
+    # server as-is (verified: the extracted server binary
+    # answers the web UI on 8200, writes its database under
+    # /data and survives a restart; see the research file).
+    # No password or token is packaged: on first start the
+    # server prints a one-time sign-in link in the container
+    # log and there is no default password. The user opens
+    # that link and sets their own password (disclosed in the
+    # .lang, in all 26 languages). No credential is baked in.
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config. The image
+      # is Debian-based and ships curl (verified live), so the
+      # probe is a curl GET of the UI index, which answers 200
+      # without authentication while the server is up (the API
+      # itself answers 401 without a sign-in, so the UI index
+      # is the right probe). Verified live: the image's own
+      # curl run one-shot against the booted server exited 0.
+      test: ["CMD", "curl", "-fs", "http://127.0.0.1:8200/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18117
+    protocol: http

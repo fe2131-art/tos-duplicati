@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Duplicati TOS 7 Docker application.
+# File name MUST be: duplicati.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati 是为 TerraMaster NAS 打造的免费开源备份工具。它将您的文件加密后增量备份到您选择的目标位置（本地文件夹、U 盘或云存储），并在网页界面中提供计划、还原与监控功能。基于官方 Duplicati Docker 镜像打包（MIT License, core）。首次运行：服务器会在容器日志中打印一次性登录链接，请打开它登录并设置您自己的密码；没有默认密码。本软件包本身不承诺任何备份目标：由您在网页界面中选择。配置与备份数据库保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。本地数据库默认以未加密方式存储。网页界面为纯 HTTP，仅供本地网络使用。"
+
+[zh-hk]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati 是為 TerraMaster NAS 打造的免費開源備份工具。它將您的檔案加密後增量備份到您選擇的目標位置（本機資料夾、USB 硬碟或雲端儲存），並在網頁介面中提供排程、還原與監控功能。基於官方 Duplicati Docker 映像打包（MIT License, core）。首次運行：伺服器會在容器日誌中列印一次性登入連結，請開啟它登入並設定您自己的密碼；沒有預設密碼。本套件本身不承諾任何備份目標：由您在網頁介面中選擇。設定與備份資料庫儲存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。本機資料庫預設以未加密方式儲存。網頁介面為純 HTTP，僅供本地網絡使用。"
+
+[en-us]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati is a free, open-source backup tool for your TerraMaster NAS. It makes encrypted, incremental backups of your files to a destination you choose — a local folder, a USB drive or cloud storage — with scheduling, restore and monitoring in the web UI. Packaged from the official Duplicati Docker image (MIT License, core). First run: the server prints a one-time sign-in link in the container log; open it to sign in, then set your own password. There is no default password. The package itself promises no backup destination: you choose it in the web UI. Configuration and the backup database are stored in the TOS data folder, so back it up with the rest of your NAS data. The local database is stored unencrypted by default. The web UI is plain HTTP for your local network only."
+
+[ko-kr]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati는 TerraMaster NAS를 위한 무료 오픈소스 백업 도구입니다. 로컬 폴더, USB 드라이브 또는 클라우드 스토리지 등 사용자가 선택한 대상에 파일을 암호화하여 증분 백업하고, 웹 UI에서 예약, 복원 및 모니터링을 제공합니다. 공식 Duplicati Docker 이미지(MIT License, core)를 기반으로 패키징되었습니다. 첫 실행 시 서버가 컨테이너 로그에 일회성 로그인 링크를 출력합니다. 이를 열어 로그인한 뒤 직접 비밀번호를 설정하세요. 기본 비밀번호는 없습니다. 이 패키지 자체는 백업 대상을 약속하지 않습니다. 웹 UI에서 직접 선택하세요. 설정과 백업 데이터베이스는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요. 로컬 데이터베이스는 기본적으로 암호화되지 않은 상태로 저장됩니다. 웹 UI는 로컬 네트워크 전용 일반 HTTP입니다."
+
+[ja-jp]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati は TerraMaster NAS 向けの無料のオープンソースのバックアップツールです。ローカルフォルダ、USB ドライブ、クラウドストレージなど、ユーザーが選んだ保存先へファイルを暗号化して増分バックアップし、Web UI でスケジュール・復元・監視を行えます。公式 Duplicati Docker イメージ（MIT License, core）を基にパッケージ化しました。初回起動時、サーバーはコンテナのログに一度きりのサインイン用リンクを出力します。それを開いてサインインし、自分のパスワードを設定してください。既定のパスワードはありません。このパッケージ自体はバックアップ先を約束しません。Web UI で自分で選んでください。設定とバックアップデータベースは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。ローカルデータベースは既定で暗号化されずに保存されます。Web UI はローカルネットワーク専用の平文 HTTP です。"
+
+[de-de]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati ist ein kostenloses Open-Source-Backup-Tool für Ihr TerraMaster NAS. Es erstellt verschlüsselte, inkrementelle Backups Ihrer Dateien an ein Ziel Ihrer Wahl — einen lokalen Ordner, ein USB-Laufwerk oder Cloud-Speicher — mit Zeitplanung, Wiederherstellung und Überwachung in der Weboberfläche. Paketiert aus dem offiziellen Duplicati-Docker-Image (MIT License, core). Erster Start: Der Server gibt einen einmaligen Anmeldelink im Container-Protokoll aus; öffnen Sie ihn zur Anmeldung und legen Sie dann Ihr eigenes Passwort fest. Es gibt kein Standardpasswort. Das Paket selbst verspricht kein Backup-Ziel: Sie wählen es in der Weboberfläche. Konfiguration und Backup-Datenbank liegen im TOS-Datenordner, sichern Sie sie also mit den übrigen NAS-Daten. Die lokale Datenbank wird standardmäßig unverschlüsselt gespeichert. Die Weboberfläche ist reines HTTP nur für Ihr lokales Netzwerk."
+
+[fr-fr]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati est un outil de sauvegarde gratuit et open source pour votre TerraMaster NAS. Il réalise des sauvegardes chiffrées et incrémentielles de vos fichiers vers une destination de votre choix — un dossier local, un disque USB ou un stockage cloud — avec planification, restauration et suivi dans l'interface web. Empaqueté à partir de l'image Docker officielle de Duplicati (MIT License, core). Premier démarrage : le serveur affiche un lien de connexion à usage unique dans le journal du conteneur ; ouvrez-le pour vous connecter, puis définissez votre propre mot de passe. Il n'y a pas de mot de passe par défaut. Le paquet lui-même ne promet aucune destination de sauvegarde : c'est vous qui la choisissez dans l'interface web. La configuration et la base de données de sauvegarde sont stockées dans le dossier de données TOS, sauvegardez-les donc avec le reste des données de votre NAS. La base de données locale est stockée non chiffrée par défaut. L'interface web est en HTTP simple, pour votre réseau local uniquement."
+
+[it-it]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati è uno strumento di backup gratuito e open source per il tuo TerraMaster NAS. Crea backup crittografati e incrementali dei tuoi file verso una destinazione a tua scelta — una cartella locale, un'unità USB o l'archiviazione cloud — con pianificazione, ripristino e monitoraggio nell'interfaccia web. Impacchettato dall'immagine Docker ufficiale di Duplicati (MIT License, core). Primo avvio: il server stampa un link di accesso monouso nel registro del container; aprilo per accedere e poi imposta la tua password. Non esiste una password predefinita. Il pacchetto in sé non promette alcuna destinazione di backup: la scegli tu nell'interfaccia web. Configurazione e database di backup sono archiviati nella cartella dati TOS, quindi eseguine il backup insieme al resto dei dati del NAS. Il database locale è archiviato non crittografato per impostazione predefinita. L'interfaccia web è semplice HTTP, solo per la tua rete locale."
+
+[es-es]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati es una herramienta de copia de seguridad gratuita y de código abierto para su TerraMaster NAS. Realiza copias de seguridad cifradas e incrementales de sus archivos en un destino que usted elija — una carpeta local, una unidad USB o almacenamiento en la nube — con programación, restauración y supervisión en la interfaz web. Empaquetado a partir de la imagen Docker oficial de Duplicati (MIT License, core). Primer inicio: el servidor muestra un enlace de inicio de sesión de un solo uso en el registro del contenedor; ábralo para iniciar sesión y luego establezca su propia contraseña. No hay contraseña predeterminada. El paquete en sí no promete ningún destino de copia de seguridad: usted lo elige en la interfaz web. La configuración y la base de datos de copias de seguridad se guardan en la carpeta de datos de TOS, así que haga una copia de seguridad junto con el resto de los datos de su NAS. La base de datos local se almacena sin cifrar de forma predeterminada. La interfaz web es HTTP simple, solo para su red local."
+
+[hu-hu]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "A Duplicati egy ingyenes, nyílt forráskódú biztonsági mentési eszköz az Ön TerraMaster NAS-ához. Titkosított, növekményes mentéseket készít a fájljairól egy Ön által választott célhelyre — helyi mappába, USB-meghajtóra vagy felhőtárhelyre — ütemezéssel, visszaállítással és figyeléssel a webes felületen. A hivatalos Duplicati Docker-képből csomagolva (MIT License, core). Első indítás: a kiszolgáló egyszer használatos bejelentkezési hivatkozást ír a tároló naplójába; nyissa meg a bejelentkezéshez, majd állítsa be saját jelszavát. Nincs alapértelmezett jelszó. Maga a csomag nem ígér biztonsági mentési célhelyet: azt Ön választja ki a webes felületen. A beállítások és a mentési adatbázis a TOS adatmappában vannak, ezért a NAS többi adatával együtt készítsen róluk biztonsági mentést. A helyi adatbázis alapértelmezés szerint titkosítatlanul tárolódik. A webes felület sima HTTP, csak a helyi hálózatra."
+
+[pl-pl]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati to darmowe narzędzie do tworzenia kopii zapasowych o otwartym kodzie źródłowym dla Twojego TerraMaster NAS. Tworzy zaszyfrowane, przyrostowe kopie zapasowe plików w miejscu docelowym wybranym przez Ciebie — folderze lokalnym, dysku USB lub pamięci w chmurze — z harmonogramem, przywracaniem i monitorowaniem w interfejsie internetowym. Spakowane z oficjalnego obrazu Docker Duplicati (MIT License, core). Pierwsze uruchomienie: serwer wypisuje jednorazowy link logowania w dzienniku kontenera; otwórz go, aby się zalogować, a następnie ustaw własne hasło. Nie ma hasła domyślnego. Sam pakiet nie obiecuje żadnego miejsca docelowego kopii zapasowej: wybierasz je w interfejsie internetowym. Konfiguracja i baza danych kopii zapasowych są przechowywane w folderze danych TOS, więc wykonaj ich kopię zapasową wraz z pozostałymi danymi NAS. Lokalna baza danych jest domyślnie przechowywana bez szyfrowania. Interfejs internetowy to zwykłe HTTP, tylko dla Twojej sieci lokalnej."
+
+[tr-tr]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati, TerraMaster NAS'ınız için ücretsiz, açık kaynaklı bir yedekleme aracıdır. Dosyalarınızın şifrelenmiş, artımlı yedeklerini seçtiğiniz bir hedefe — yerel bir klasöre, USB sürücüye veya bulut depolamaya — web arayüzünde zamanlama, geri yükleme ve izleme ile oluşturur. Resmî Duplicati Docker imajından paketlenmiştir (MIT License, core). İlk çalıştırmada sunucu, kapsayıcı günlüğüne tek kullanımlık bir oturum açma bağlantısı yazdırır; oturum açmak için açın ve ardından kendi parolanızı belirleyin. Varsayılan parola yoktur. Paketin kendisi herhangi bir yedekleme hedefi vaat etmez: bunu web arayüzünde siz seçersiniz. Yapılandırma ve yedekleme veritabanı TOS veri klasöründe saklanır; NAS'ınızdaki diğer verilerle birlikte yedekleyin. Yerel veritabanı varsayılan olarak şifrelenmemiş olarak saklanır. Web arayüzü, yalnızca yerel ağınız için düz HTTP'dir."
+
+[ru-ru]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati — бесплатный инструмент резервного копирования с открытым исходным кодом для вашего TerraMaster NAS. Он создаёт зашифрованные инкрементные резервные копии ваших файлов в выбранное вами место — локальную папку, USB-накопитель или облачное хранилище — с планированием, восстановлением и мониторингом в веб-интерфейсе. Упаковано из официального Docker-образа Duplicati (MIT License, core). Первый запуск: сервер выводит одноразовую ссылку для входа в журнал контейнера; откройте её, чтобы войти, а затем задайте собственный пароль. Пароля по умолчанию нет. Сам пакет не обещает никакого места назначения резервных копий: вы выбираете его в веб-интерфейсе. Конфигурация и база данных резервных копий хранятся в папке данных TOS, делайте их резервные копии вместе с остальными данными NAS. Локальная база данных по умолчанию хранится незашифрованной. Веб-интерфейс — обычный HTTP, только для вашей локальной сети."
+
+[pt-pt]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "O Duplicati é uma ferramenta de cópia de segurança gratuita e de código aberto para o seu TerraMaster NAS. Cria cópias de segurança cifradas e incrementais dos seus ficheiros para um destino à sua escolha — uma pasta local, uma unidade USB ou armazenamento na nuvem — com agendamento, restauro e monitorização na interface web. Empacotado a partir da imagem Docker oficial do Duplicati (MIT License, core). Primeira execução: o servidor imprime um link de início de sessão de utilização única no registo do contentor; abra-o para iniciar sessão e depois defina a sua própria palavra-passe. Não existe palavra-passe predefinida. O pacote em si não promete nenhum destino de cópia de segurança: é você quem o escolhe na interface web. A configuração e a base de dados de cópias de segurança são guardadas na pasta de dados TOS, por isso faça cópias de segurança juntamente com os restantes dados do NAS. A base de dados local é guardada sem cifrar por predefinição. A interface web é HTTP simples, apenas para a sua rede local."
+
+[cs-cz]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati je bezplatný open source nástroj pro zálohování pro váš TerraMaster NAS. Vytváří šifrované, přírůstkové zálohy vašich souborů do cíle, který si zvolíte — místní složky, USB disku nebo cloudového úložiště — s plánováním, obnovou a monitorováním ve webovém rozhraní. Zabaleno z oficiálního Docker obrazu Duplicati (MIT License, core). První spuštění: server vytiskne jednorázový přihlašovací odkaz do protokolu kontejneru; otevřete jej pro přihlášení a poté si nastavte vlastní heslo. Neexistuje žádné výchozí heslo. Samotný balíček neslibuje žádný cíl zálohování: volíte jej ve webovém rozhraní. Konfigurace a zálohovací databáze jsou uloženy ve složce dat TOS, zálohujte je proto společně s ostatními daty vašeho NAS. Místní databáze je ve výchozím nastavení uložena nešifrovaná. Webové rozhraní je prosté HTTP, pouze pro vaši místní síť."
+
+[da-dk]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati er et gratis open source-værktøj til sikkerhedskopiering til din TerraMaster NAS. Det laver krypterede, inkrementelle sikkerhedskopier af dine filer til en destination, du selv vælger — en lokal mappe, et USB-drev eller cloud-lager — med planlægning, gendannelse og overvågning i webgrænsefladen. Pakket fra det officielle Duplicati Docker-image (MIT License, core). Første kørsel: Serveren udskriver et engangsloginlink i containerens log; åbn det for at logge ind, og indstil derefter din egen adgangskode. Der er ingen standardadgangskode. Selve pakken lover ingen sikkerhedskopieringsdestination: Du vælger den i webgrænsefladen. Konfiguration og sikkerhedskopieringsdatabasen gemmes i TOS-datamappen, så tag backup af dem sammen med resten af dine NAS-data. Den lokale database gemmes ukrypteret som standard. Webgrænsefladen er almindelig HTTP, kun til dit lokale netværk."
+
+[nl-nl]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati is een gratis opensource-back-uptool voor uw TerraMaster NAS. Het maakt versleutelde, incrementele back-ups van uw bestanden naar een bestemming die u zelf kiest — een lokale map, een USB-station of cloudopslag — met planning, herstel en bewaking in de webinterface. Verpakt uit de officiële Duplicati Docker-image (MIT License, core). Eerste keer opstarten: de server drukt een eenmalige aanmeldlink af in het containerlogboek; open deze om u aan te melden en stel daarna uw eigen wachtwoord in. Er is geen standaardwachtwoord. Het pakket zelf belooft geen back-upbestemming: u kiest deze in de webinterface. Configuratie en de back-updatabase worden opgeslagen in de TOS-gegevensmap, maak er dus een back-up van samen met de rest van uw NAS-gegevens. De lokale database wordt standaard onversleuteld opgeslagen. De webinterface is gewone HTTP, alleen voor uw lokale netwerk."
+
+[nb-no]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati er et gratis sikkerhetskopieringsverktøy med åpen kildekode for din TerraMaster NAS. Det lager krypterte, inkrementelle sikkerhetskopier av filene dine til et mål du selv velger — en lokal mappe, en USB-stasjon eller skylagring — med planlegging, gjenoppretting og overvåking i webgrensesnittet. Pakket fra det offisielle Duplicati Docker-bildet (MIT License, core). Første kjøring: Serveren skriver ut en engangs påloggingslenke i containerloggen; åpne den for å logge inn, og sett deretter ditt eget passord. Det finnes ikke noe standardpassord. Selve pakken lover ingen sikkerhetskopieringsdestinasjon: Du velger den i webgrensesnittet. Konfigurasjon og sikkerhetskopieringsdatabasen lagres i TOS-datamappen, så ta sikkerhetskopi av dem sammen med resten av NAS-dataene dine. Den lokale databasen lagres ukryptert som standard. Webgrensesnittet er ren HTTP, kun for ditt lokale nettverk."
+
+[sv-se]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati är ett gratis säkerhetskopieringsverktyg med öppen källkod för din TerraMaster NAS. Det skapar krypterade, inkrementella säkerhetskopior av dina filer till en destination som du själv väljer — en lokal mapp, en USB-enhet eller molnlagring — med schemaläggning, återställning och övervakning i webbgränssnittet. Paketerad från den officiella Duplicati Docker-avbildningen (MIT License, core). Första körningen: Servern skriver ut en engångsinloggningslänk i containerns logg; öppna den för att logga in och ställ sedan in ditt eget lösenord. Det finns inget standardlösenord. Själva paketet lovar ingen säkerhetskopieringsdestination: Du väljer den i webbgränssnittet. Konfiguration och säkerhetskopieringsdatabasen lagras i TOS-datamappen, så säkerhetskopiera dem tillsammans med resten av dina NAS-data. Den lokala databasen lagras okrypterad som standard. Webbgränssnittet är vanlig HTTP, endast för ditt lokala nätverk."
+
+[el-gr]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Το Duplicati είναι ένα δωρεάν εργαλείο δημιουργίας αντιγράφων ασφαλείας ανοιχτού κώδικα για το TerraMaster NAS σας. Δημιουργεί κρυπτογραφημένα, σταδιακά αντίγραφα ασφαλείας των αρχείων σας σε έναν προορισμό της επιλογής σας — έναν τοπικό φάκελο, μια μονάδα USB ή αποθήκευση στο cloud — με προγραμματισμό, επαναφορά και παρακολούθηση στο περιβάλλον ιστού. Πακεταρισμένο από την επίσημη εικόνα Docker του Duplicati (MIT License, core). Πρώτη εκτέλεση: ο διακομιστής εκτυπώνει έναν σύνδεσμο σύνδεσης μίας χρήσης στο αρχείο καταγραφής του container. Ανοίξτε τον για να συνδεθείτε και, στη συνέχεια, ορίστε τον δικό σας κωδικό πρόσβασης. Δεν υπάρχει προεπιλεγμένος κωδικός πρόσβασης. Το ίδιο το πακέτο δεν υπόσχεται κανέναν προορισμό αντιγράφων ασφαλείας: τον επιλέγετε εσείς στο περιβάλλον ιστού. Η διαμόρφωση και η βάση δεδομένων αντιγράφων ασφαλείας αποθηκεύονται στον φάκελο δεδομένων TOS, οπότε δημιουργήστε αντίγραφα ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Η τοπική βάση δεδομένων αποθηκεύεται μη κρυπτογραφημένη από προεπιλογή. Το περιβάλλον ιστού είναι απλό HTTP, μόνο για το τοπικό σας δίκτυο."
+
+[ro-ro]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati este un instrument gratuit de backup, open source, pentru TerraMaster NAS-ul dumneavoastră. Creează copii de siguranță criptate și incrementale ale fișierelor dumneavoastră către o destinație aleasă de dumneavoastră — un folder local, o unitate USB sau stocare în cloud — cu programare, restaurare și monitorizare în interfața web. Împachetat din imaginea Docker oficială Duplicati (MIT License, core). Prima rulare: serverul tipărește un link de autentificare de unică folosință în jurnalul containerului; deschideți-l pentru a vă autentifica, apoi setați propria parolă. Nu există o parolă implicită. Pachetul în sine nu promite nicio destinație de backup: o alegeți dumneavoastră în interfața web. Configurația și baza de date de backup sunt stocate în folderul de date TOS, așa că faceți-le copii de siguranță împreună cu restul datelor NAS-ului. Baza de date locală este stocată necriptată implicit. Interfața web este HTTP simplu, doar pentru rețeaua dumneavoastră locală."
+
+[th-th]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati คือเครื่องมือสำรองข้อมูลแบบโอเพนซอร์สฟรีสำหรับ TerraMaster NAS ของคุณ สร้างข้อมูลสำรองแบบเข้ารหัสและแบบเพิ่มทีละส่วนของไฟล์ของคุณไปยังปลายทางที่คุณเลือก ไม่ว่าจะเป็นโฟลเดอร์ในเครื่อง ไดรฟ์ USB หรือที่เก็บข้อมูลบนคลาวด์ พร้อมการตั้งเวลา การกู้คืน และการตรวจสอบในเว็บอินเทอร์เฟซ แพ็กเกจจากอิมเมจ Docker อย่างเป็นทางการของ Duplicati (MIT License, core) การรันครั้งแรก เซิร์ฟเวอร์จะพิมพ์ลิงก์ลงชื่อเข้าใช้แบบใช้ครั้งเดียวในบันทึกของคอนเทนเนอร์ เปิดลิงก์เพื่อลงชื่อเข้าใช้ จากนั้นตั้งรหัสผ่านของคุณเอง ไม่มีรหัสผ่านเริ่มต้น แพ็กเกจนี้ไม่ได้สัญญาว่าจะมีปลายทางสำรองข้อมูลใด ๆ คุณเป็นผู้เลือกในเว็บอินเทอร์เฟซ การตั้งค่าและฐานข้อมูลสำรองจะถูกจัดเก็บในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลร่วมกับข้อมูลอื่น ๆ ของ NAS ฐานข้อมูลในเครื่องจะถูกจัดเก็บแบบไม่เข้ารหัสตามค่าเริ่มต้น เว็บอินเทอร์เฟซเป็น HTTP ธรรมดาสำหรับเครือข่ายท้องถิ่นของคุณเท่านั้น"
+
+[vi-vn]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati là công cụ sao lưu miễn phí, mã nguồn mở dành cho TerraMaster NAS của bạn. Nó tạo các bản sao lưu được mã hóa, tăng dần cho các tệp của bạn tới đích do bạn chọn — một thư mục cục bộ, ổ USB hoặc bộ nhớ đám mây — với lập lịch, khôi phục và giám sát trong giao diện web. Được đóng gói từ image Docker chính thức của Duplicati (MIT License, core). Lần chạy đầu tiên: máy chủ in một liên kết đăng nhập dùng một lần trong nhật ký container; hãy mở nó để đăng nhập, sau đó đặt mật khẩu của riêng bạn. Không có mật khẩu mặc định. Bản thân gói không hứa hẹn bất kỳ đích sao lưu nào: bạn chọn nó trong giao diện web. Cấu hình và cơ sở dữ liệu sao lưu được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần còn lại của dữ liệu NAS. Cơ sở dữ liệu cục bộ được lưu trữ không mã hóa theo mặc định. Giao diện web là HTTP thuần túy, chỉ dành cho mạng cục bộ của bạn."
+
+[id-id]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati adalah alat pencadangan gratis dan sumber terbuka untuk TerraMaster NAS Anda. Alat ini membuat cadangan terenkripsi dan bertahap dari file Anda ke tujuan yang Anda pilih — folder lokal, drive USB, atau penyimpanan cloud — dengan penjadwalan, pemulihan, dan pemantauan di antarmuka web. Dikemas dari image Docker resmi Duplicati (MIT License, core). Jalankan pertama kali: server mencetak tautan masuk sekali pakai di log container; buka untuk masuk, lalu atur kata sandi Anda sendiri. Tidak ada kata sandi default. Paket itu sendiri tidak menjanjikan tujuan pencadangan apa pun: Anda memilihnya di antarmuka web. Konfigurasi dan database cadangan disimpan di folder data TOS, jadi cadangkan bersama data NAS lainnya. Database lokal disimpan tanpa enkripsi secara default. Antarmuka web adalah HTTP biasa, hanya untuk jaringan lokal Anda."
+
+[ar-sa]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati أداة نسخ احتياطي مجانية ومفتوحة المصدر لجهاز TerraMaster NAS الخاص بك. تُنشئ نسخًا احتياطية مشفّرة وتزايدية لملفاتك إلى وجهة تختارها — مجلد محلي أو محرك USB أو تخزين سحابي — مع الجدولة والاستعادة والمراقبة في واجهة الويب. مُغلّفة من صورة Docker الرسمية لـ Duplicati (MIT License, core). التشغيل الأول: يطبع الخادم رابط تسجيل دخول لمرة واحدة في سجل الحاوية؛ افتحه لتسجيل الدخول، ثم عيّن كلمة المرور الخاصة بك. لا توجد كلمة مرور افتراضية. الحزمة نفسها لا تعد بأي وجهة نسخ احتياطي: أنت تختارها في واجهة الويب. تُحفظ الإعدادات وقاعدة بيانات النسخ الاحتياطي في مجلد بيانات TOS، لذا انسخها احتياطيًا مع بقية بيانات NAS. تُحفظ قاعدة البيانات المحلية غير مشفّرة افتراضيًا. واجهة الويب هي HTTP عادية، لشبكتك المحلية فقط."
+
+[he-il]
+name = "Duplicati"
+auth = "fe2131-art"
+descript = "Duplicati הוא כלי גיבוי חינמי בקוד פתוח עבור ה-TerraMaster NAS שלך. הוא יוצר גיבויים מוצפנים והדרגתיים של הקבצים שלך ליעד שתבחר — תיקייה מקומית, כונן USB או אחסון בענן — עם תזמון, שחזור וניטור בממשק האינטרנט. נארז מתמונת ה-Docker הרשמית של Duplicati (MIT License, core). הפעלה ראשונה: השרת מדפיס קישור כניסה חד-פעמי ביומן המכולה; פתח אותו כדי להיכנס, ואז הגדר סיסמה משלך. אין סיסמת ברירת מחדל. החבילה עצמה אינה מבטיחה שום יעד גיבוי: אתה בוחר אותו בממשק האינטרנט. התצורה ומסד נתוני הגיבוי נשמרים בתיקיית הנתונים של TOS, לכן גבה אותם יחד עם שאר נתוני ה-NAS. מסד הנתונים המקומי נשמר לא מוצפן כברירת מחדל. ממשק האינטרנט הוא HTTP רגיל, לרשת המקומית שלך בלבד."
