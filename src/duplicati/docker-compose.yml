@@ -4,19 +4,21 @@ services:
   __APP_ID__:
     image: duplicati/duplicati:2.4.1.2-stable
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # All server state lives under /data (XDG_CONFIG_HOME=/data
+    # in the image env): the server database
+    # Duplicati/Duplicati-server.sqlite, machineid.txt and
+    # installation.txt were all written there on a test boot, and
+    # a restart re-read the same database, so only this path is
+    # mounted. An empty data folder is safe: the server creates
+    # its database on first start. Back this folder up with the
+    # rest of the NAS data. Backup destinations themselves are
+    # NOT under /data: the user picks them in the web UI (local
+    # folder, USB drive, cloud storage), and the package promises
+    # no destination.
     volumes:
-      # All server state lives under /data (XDG_CONFIG_HOME=/data
-      # in the image env): the server database
-      # Duplicati/Duplicati-server.sqlite, machineid.txt and
-      # installation.txt were all written there on a test boot, and
-      # a restart re-read the same database, so only this path is
-      # mounted. An empty data folder is safe: the server creates
-      # its database on first start. Back this folder up with the
-      # rest of the NAS data. Backup destinations themselves are
-      # NOT under /data: the user picks them in the web UI (local
-      # folder, USB drive, cloud storage), and the package promises
-      # no destination.
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # Web UI only (the server listens on 8200 by default,
     # DUPLICATI__WEBSERVICE_PORT=8200 in the image env).
@@ -26,13 +28,14 @@ services:
       - "18117:8200"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-    # No user: field — the image declares no User, and its
+    # V1 remediation 2026-12-14/15: user: now set explicitly in this file (previously no user field) — the image declares no User, and its
     # entrypoint (/usr/bin/tini -- /run-as-user.sh) only drops
-    # privileges when UID/GID env vars are set; with none set
-    # it execs duplicati-server as root by design. The package
-    # sets no UID/GID, so it leaves the image's own user alone
-    # (same reasoning as Chroma #37). Root execution means the
-    # TOS data folder is writable by construction.
+    # privileges via useradd/su when UID/GID env vars are set; with
+    # none set it takes the else branch and execs duplicati-server
+    # directly as the container user, so with user: 1000:1000 the
+    # server runs as uid 1000 with no chown/useradd/su (verified
+    # from /run-as-user.sh source 2026-12-15). The TOS installer
+    # chowns the data folder to the app user.
     # No command: override — the image's own Entrypoint + Cmd
     # (tini -- /run-as-user.sh duplicati-server) boots the
     # server as-is (verified: the extracted server binary
